@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>🩷🫧🌷wawa cantik🩷🫧🌷</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      transition: background-color 1s ease;
+      padding: 50px;
+    }
+    img {
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    }
+    audio {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🩷🫧🌷wawa cantik🩷🫧🌷</h1>
+  
+<head>
+  <meta charset="UTF-8">
+  <title>Ganti Foto</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      margin-top: 50px;
+    }
+
+    img {
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(255, 129, 247, 0.489);
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+
+  <!-- Gambar utama -->
+  <img id="gambar" src="foto.jpg" alt="Foto">
+
+  <!-- Tombol untuk mengganti gambar -->
+  <div>
+    <button onclick="gantiFoto()">Ganti Foto</button>
+  </div>
+
+  <script>
+    // Daftar gambar
+    const gambarList = ["fotoo2.jpg", "fotoo3.jpg", "fotoo4.jpg"];
+    let index = 0;
+
+    function gantiFoto() {
+      // Update indeks
+      index = (index + 1) % gambarList.length;
+      // Ubah src gambar
+      document.getElementById("gambar").src = gambarList[index];
+    }
+  </script>
+
+
+  <!-- Pemutar Lagu -->
+  <div>
+    <audio controls autoplay>
+      <source src="ddgsound.mp3" type="audio/mpeg">
+      Browser Anda tidak mendukung audio.
+    </audio>
+  </div>
+
+  <meta charset="UTF-8">
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      transition: background-color 0.5s ease;
+      padding-top: 100px;
+    }
+
+    button {
+      background-color: pink;
+      border: none;
+      padding: 15px 30px;
+      font-size: 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    button:hover {
+      background-color: hotpink;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+
+    <head>
+        <meta charset="UTF-8">
+        <style>
+          body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            transition: background-color 0.5s ease;
+            padding-top: 100px;
+          }
+      
+          h1 {
+            color: #333;
+          }
+      
+          button {
+            background-color: pink;
+            color: black;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            border-radius: 8px;
+            cursor: pointer;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+          }
+      
+          button:hover {
+            background-color: deeppink;
+            color: white;
+          }
+        </style>
+      </head>
+      <body>
+      
+        <!-- Tombol Pink -->
+        <button onclick="gantiBackground()">Ganti warna background</button>
+      
+        <script>
+          // Daftar warna background
+          const warna = ["#FFDEE9", "#B5FFFC", "#C9F0FF", "#FFD6A5", "#FDFFB6"];
+          let i = 0;
+      
+          function gantiBackground() {
+            document.body.style.backgroundColor = warna[i];
+            i = (i + 1) % warna.length;
+          }
+        </script>
+</body>
+</html>
